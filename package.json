@@ -1,0 +1,17 @@
+{
+  "name": "spes-2-0",
+  "version": "1.0.0",
+  "description": "Spes 2.0 decision tool with Node proxy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
